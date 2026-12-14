@@ -1,27 +1,26 @@
  # **Installation instructions**
- ## **PS2**
+ ## **PlayStation 2** (PCSX2)
  1. Put the downloaded pnach file(s) into PCSX2/cheats/ folder (by default in Documents/PCSX2/, or next to PCSX2 if portable)
  2. Boot your game
  3. Settings -> Game Properties -> Cheats -> tick Enable Cheats
  4. Tink on any cheats you'd like to use
  5. Click Reload Cheats
 
- ## **PS3**
+ ## **PlayStation 3** (RPCS3)
  1. Merge your game patches together
  2. Name the file imported_patch.yml
- 3. Place the file into rpcs3/patches/
+ 3. Place the file into RPCS3/patches/
  4. Open RPCS3, and go to Manage -> Game Patches
  5. Find your game and tick on any patch you'd like to use
  6. Click Save
- 7. Reload game
 
- ## **PSP**
+ ## **PlayStation Portable** (PPSSPP)
  1. Copy the file(s) into PPSSPP/memstick/PSP/Cheats/
  2. Boot your game and pause it or right click the game
  3. Click Cheats
  4. Tick anything you'd like to use
 
- ## **PS Vita/TV**
+ ## **PlayStation Vita/TV** (hardware and Vita3K)
  ### **VitaCheat database files (*.PSV)**
  #### **PS Vita/TV**
  1. Install and setup VitaCheat (https://github.com/r0ah/vitacheat/wiki/Quick-Start)
@@ -65,3 +64,17 @@
  If all controllers control slot 1, MiniVitaTV hasn't been setup properly or PS TV mode hasn't been enabled.
    
  If the button hint doesn't appear in the arte menu, the patch isn't loaded. Check if you put the patch in the correct place, and if you setup your config.txt properly.
+
+ ### Nintendo DS (melonDS)
+ 1. Place the file next to the game (make sure it has the same name as the ROM itself)
+ 2. Boot the game
+ 3. Click System -> Setup cheat codes
+ 4. Tick any cheat you would like to use
+ 5. Restart the game
+
+ ### Game Boy Advance (mGBA)
+ 1. Place the file next to the game (make sure it has the same name as the ROM itself)
+ 2. Boot the game
+ 3. Click Tools -> Cheats
+ 4. Tick any cheat you would like to use
+ 5. Restart the game
