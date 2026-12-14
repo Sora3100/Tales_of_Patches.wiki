@@ -61,7 +61,7 @@
  
  Once in-game, player 2-4 can either change their control mode from the field arte menu, or in battle with select.
 
- ##### **Troubleshooting**
+ #### **Troubleshooting**
  If all controllers control slot 1, MiniVitaTV hasn't been setup properly or PS TV mode hasn't been enabled.
    
  If the button hint doesn't appear in the arte menu, the patch isn't loaded. Check if you put the patch in the correct place, and if you setup your config.txt properly.
