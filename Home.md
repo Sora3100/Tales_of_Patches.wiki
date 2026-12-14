@@ -1,10 +1,4 @@
  # **Installation instructions**
- ## **Quickjump**
- * [PlayStation 2](#PS2)
- * [PlayStation 3](#PS3)
- * [PlayStation Portable](#PSP)
- * [PlayStation Vita/TV](#PS-VitaTV)
-
  ## **PS2**
  1. Put the downloaded pnach file(s) into PCSX2/cheats/ folder (by default in Documents/PCSX2/, or next to PCSX2 if portable)
  2. Boot your game
